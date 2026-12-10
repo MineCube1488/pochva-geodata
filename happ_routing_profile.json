@@ -15,14 +15,12 @@
   "RouteOrder": "block-proxy-direct",
   "DirectSites": [
     "geosite:category-ru",
-    "geosite:steam",
-    "geosite:riot"
+    "geosite:steam"
   ],
   "DirectIp": [
     "geoip:private",
     "geoip:ru",
-    "geoip:steam-ip",
-    "geoip:riot-ip"
+    "geoip:steam-ip"
   ],
   "ProxySites": [],
   "ProxyIp": [],
