@@ -24,10 +24,7 @@
     "geoip:steam-ip",
     "geoip:riot-ip"
   ],
-  "ProxySites": [
-    "domain:sgp.pvp.net",
-    "full:valorant.secure.dyn.riotcdn.net"
-  ],
+  "ProxySites": [],
   "ProxyIp": [],
   "BlockSites": [
     "geosite:category-ads-all"
